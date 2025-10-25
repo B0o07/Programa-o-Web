@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <signos>
+        <signo>
+            <dataInicio>21/03</dataInicio>
+            <dataFim>20/04</dataFim>
+            <signoNome>Áries</signoNome>
+            <descricao>Áries é enérgico, assertivo e impulsivo; costuma tomar iniciativa, gosta de desafios e de liderança, mas pode ser impaciente e direto demais.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>21/04</dataInicio>
+            <dataFim>20/05</dataFim>
+            <signoNome>Touro</signoNome>
+            <descricao>Touro é prático, estável e sensorial; valoriza segurança, conforto e perseverança, sendo paciente e confiável, porém às vezes teimoso e resistente a mudanças.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>21/05</dataInicio>
+            <dataFim>20/06</dataFim>
+            <signoNome>Gêmeos</signoNome>
+            <descricao>Gêmeos é comunicativo, curioso e adaptável; tem mente ativa e habilidade para socializar e aprender, mas pode dispersar-se e parecer inconsistente.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>21/06</dataInicio>
+            <dataFim>22/07</dataFim>
+            <signoNome>Câncer</signoNome>
+            <descricao>Câncer é emocional, protetor e intuitivo; valoriza família e laços afetivos, demonstrando cuidado e empatia, embora possa ser sensível e reservado.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>23/07</dataInicio>
+            <dataFim>22/08</dataFim>
+            <signoNome>Leão</signoNome>
+            <descricao>Leão é confiante, criativo e generoso; gosta de brilhar e assumir papéis de destaque, sendo caloroso e leal, mas por vezes teatral ou orgulhoso.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>23/08</dataInicio>
+            <dataFim>22/09</dataFim>
+            <signoNome>Virgem</signoNome>
+            <descricao>Virgem é analítico, detalhista e servicial; busca organização e eficiência, é observador e crítico construtivamente, mas pode ser perfeccionista e excessivamente autocrítico.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>23/09</dataInicio>
+            <dataFim>22/10</dataFim>
+            <signoNome>Libra</signoNome>
+            <descricao>Libra é diplomático, sociável e equilibrado; preza justiça, harmonia e relações, sendo cortês e cooperativo, porém indeciso quando precisa escolher.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>23/10</dataInicio>
+            <dataFim>21/11</dataFim>
+            <signoNome>Escorpião</signoNome>
+            <descricao>Escorpião é intenso, determinado e misterioso; tem grande profundidade emocional e poder de transformação, mostrando lealdade e força, mas também ciúme e reserva.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>22/11</dataInicio>
+            <dataFim>21/12</dataFim>
+            <signoNome>Sagitário</signoNome>
+            <descricao>Sagitário é aventureiro, otimista e filosófico; busca liberdade, conhecimento e experiências, sendo espontâneo e bem-humorado, às vezes imprudente ou direto demais.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>22/12</dataInicio>
+            <dataFim>19/01</dataFim>
+            <signoNome>Capricórnio</signoNome>
+            <descricao>Capricórnio é disciplinado, responsável e ambicioso; foca em metas de longo prazo com perseverança e senso prático, podendo parecer sério ou reservado ao lidar com emoções.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>20/01</dataInicio>
+            <dataFim>18/02</dataFim>
+            <signoNome>Aquário</signoNome>
+            <descricao>Aquário é independente, original e humanitário; valoriza ideias progressistas e amizade, sendo inovador e desapegado, às vezes imprevisível ou distante emocionalmente.</descricao>
+        </signo>
+
+        <signo>
+            <dataInicio>19/02</dataInicio>
+            <dataFim>20/03</dataFim>
+            <signoNome>Peixes</signoNome>
+            <descricao>Peixes é sensível, empático e imaginativo; tem forte intuição e capacidade de compaixão, com inclinação artística e sonhos, podendo se perder em escapismo ou idealizações.</descricao>
+        </signo>
+    </signos>
